@@ -29,5 +29,8 @@ RSSI Bytes Time Speed (bits per second)
 -82 957385 109.791 69760.5450355676
 -90 Fail
 
-A typical value of RSSI is -30 dBm with < 1 cm separation between antennas. The operational link range is 10 - 15 meters based on using 1M
-PHY mode and 0 dBm transmit power.
+A typical value of RSSI is -30 dBm with < 1 cm separation between antennas. The operational link range is 10 - 15 meters based on using 1M PHY mode and 0 dBm transmit power.
+
+#### GPS device programming over bluetooth
+
+The GPS almanac loading requires 107 seconds and the GPS ASCII configuration requires 16 seconds.

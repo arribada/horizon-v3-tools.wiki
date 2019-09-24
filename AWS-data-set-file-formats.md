@@ -4,43 +4,46 @@ Note that data sets shall grow incrementally over time i.e., historical data is 
 
 ## Device status data set
 
-Field Name Presence Type Notes Status Filter Enable Tag
-"__dt" Mandatory String Delta time since previous logged item -
-"thing_name" Mandatory String The AWS registered thing name associated with the data record -
-"timestamp" Mandatory Integer Number of seconds since the epoch -
-"last_log_file_read_pos" Optional Integer The last known read position from the log file stored on the tracker device. The information persists across multiple connections and is updated only by the tracker device. "LAST_LOG_READ_POS"
-"last_gps_fix_longitude" Optional Float GPS longitude expressed as floating point. "LAST_GPS_LOCATION"
-"last_gps_fix_latitude" Optional Float GPS latitude expressed as floating point. "LAST_GPS_LOCATION"
-"last_gps_fix_time" Optional Integer Number of seconds since the epoch "LAST_GPS_LOCATION"
-"last_cellular_connection" Optional Integer Number of seconds since the epoch "LAST_CELLULAR_CONNECT"
-"last_sat_tx" Optional Integer Number of seconds since the epoch "LAST_SAT_TX"
-"next_sat_tx" Optional Integer Number of seconds since the epoch "NEXT_SAT_TX"
-"battery_level" Optional Integer Battery charge level 0..100 "BATTERY_LEVEL"
-"battery_voltage" Optional Integer Battery voltage ADC reading. "BATTERY_VOLTAGE"
-"config_version" Optional Integer Current configuration file version used by tracker device "CONFIG_VERSION"
-"fw_version" Optional Integer Current firmware file version used by tracker device "FW_VERSION"
+| Field Name          | Presence            | Type          | Notes            | Status Filter Enable Tag |
+|---------------------|---------------------|---------------|--------------------------------|------------|
+|"__dt"               | Mandatory           | String        | Delta time since previous logged item | -   |
+|"thing_name"         | Mandatory           | String        | The AWS registered thing name associated with the data record | - |
+|"timestamp"          | Mandatory           | Integer       | Number of seconds since the epoch | -       |
+|"last_log_file_read_pos" | Optional        | Integer       | The last known read position from the log file stored on the tracker device. <br> The information persists across multiple connections and is updated only by the tracker device. | "LAST_LOG_READ_POS" |
+|"last_gps_fix_longitude" | Optional | Float | GPS longitude expressed as floating point. | "LAST_GPS_LOCATION" |
+|"last_gps_fix_latitude" | Optional | Float | GPS latitude expressed as floating point. | "LAST_GPS_LOCATION" |
+|"last_gps_fix_time" | Optional | Integer | Number of seconds since the epoch | "LAST_GPS_LOCATION" |
+|"last_cellular_connection" | Optional | Integer | Number of seconds since the epoch | "LAST_CELLULAR_CONNECT" |
+|"last_sat_tx" | Optional | Integer | Number of seconds since the epoch | "LAST_SAT_TX" |
+|"next_sat_tx" | Optional|  Integer | Number of seconds since the epoch | "NEXT_SAT_TX" |
+|"battery_level" | Optional | Integer | Battery charge level 0..100 | "BATTERY_LEVEL" |
+|"battery_voltage" | Optional | Integer | Battery voltage ADC reading. | "BATTERY_VOLTAGE" |
+|"config_version" | Optional | Integer | Current configuration file version used by tracker device | "CONFIG_VERSION" |
+|"fw_version" | Optional | Integer | Current firmware file version used by tracker device | "FW_VERSION" |
 
 ## GPS location data set
 
-Field Name Presence Type Notes Logging Filter Enable Tag
-"__dt" Mandatory String Delta time since previous logged item -
-"thing_name" Mandatory String The AWS registered thing name associated with the data record -
-"timestamp" Mandatory Integer Number of seconds since the epoch Derived from either "TIMESTAMP" or "DATETIME". In either case it shall be converted to a "timestamp" value by the AWS lambda function processing.
-"longitude" Mandatory Float GPS longitude co-ordinate "GPS"
-"latitude" Mandatory Float GPS latitude co-ordinate "GPS"
-"height" Mandatory Float GPS height in metres "GPS"
-"h_acc" Mandatory Float GPS horizontal accuracy in metres "GPS"
-"v_acc" Mandatory Float GPS vertical accuracy in metres "GPS"
-"ttff" Optional Integer Time To First Fix in seconds "GPS"
+|Field Name | Presence | Type | Notes | Logging Filter Enable Tag |
+|-----------|----------|------|-------|---------------------------|
+|"__dt" | Mandatory | String | Delta time since previous logged item | - |
+|"thing_name" | Mandatory | String | The AWS registered thing name associated with the data record | - |
+|"timestamp" | Mandatory | Integer | Number of seconds since the epoch Derived from either "TIMESTAMP" or "DATETIME". | In either case it shall be converted to a "timestamp" value by the AWS lambda function processing. |
+|"longitude" | Mandatory | Float | GPS longitude co-ordinate | "GPS" |
+|"latitude" | Mandatory | Float | GPS latitude co-ordinate |"GPS" |
+|"height" | Mandatory | Float | GPS height in metres |"GPS"|
+|"h_acc" | Mandatory | Float | GPS horizontal accuracy in metres |"GPS"|
+|"v_acc" | Mandatory | Float | GPS vertical accuracy in metres |"GPS"|
+|"ttff" | Optional | Integer | Time To First Fix in seconds |"GPS"|
 
 ## Battery data set
 
-Field Name Presence Type Notes Logging Filter Enable Tag
-"__dt" Mandatory String Delta time since previous logged item -
-"thing_name" Mandatory String The AWS registered thing name associated with the data record -
-"timestamp" Mandatory Integer Number of seconds since the epoch -
-"battery_level" Optional Integer "BATTERY_LEVEL"
-"battery_voltage" Optional Integer "BATTERY_VOLTAGE"
+|Field Name | Presence | Type | Notes | Logging Filter Enable Tag |
+|-----------|----------|------|-------|---------------------------|
+|"__dt" | Mandatory | String | Delta time since previous logged item | - |
+|"thing_name" | Mandatory | String | The AWS registered thing name associated with the data record | - |
+|"timestamp" | Mandatory | Integer | Number of seconds since the epoch | - |
+|"battery_level" | Optional | Integer || "BATTERY_LEVEL" |
+|"battery_voltage" | Optional | Integer || "BATTERY_VOLTAGE" |
 
 ## AWS device shadow JSON record format
 

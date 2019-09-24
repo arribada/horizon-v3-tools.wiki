@@ -31,6 +31,7 @@ For each device found, its log file shall be downloaded unless the --log_skip_do
 
 ## Example output
 
+```
 $ sudo ble_auto --scan_timeout 1 --log_erase --log_create --reset
 2018-10-31 15:08:36,459 ble_auto INFO Scanning for new devices...
 2018-10-31 15:08:37,467 ble_auto INFO Discovered device=c8:cb:86:a9:04:e2 rssi=-57

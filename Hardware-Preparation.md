@@ -2,7 +2,7 @@
 
 With the board held in the following orientation:
 
-IMAGE OF TAG
+![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/tag.png)
 
 * Attach the Salt Water Switch via a cable to the Salt Water Switch picoblade connector (top edge connector)
 * Attach the USB micro B cable between a Linux PC and the micro USB connector (left edge, lower connector)
@@ -12,14 +12,14 @@ IMAGE OF TAG
 
 With the board held in the following orientation:
 
-IMAGE OF CELL BOARD
+![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/cell1.png)
 
 * Attach the Antenna via a cable to the U.FL antenna connector (left edge connector)
 * Attach the Plastic Tracker board Cellular connector to the RCPT connector(down edge)
 
 With the board held in the following orientation, turned around :
 
-IMAGE OF BACK OF CELL BOARD
+![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/cell2.png)
 
 * Attach the battery via a cable to the Battery picoblade connector (Upside edge)
 * Insert a SIM card in the sim card holder
@@ -28,7 +28,7 @@ IMAGE OF BACK OF CELL BOARD
 
 First time secure bootloader programming must be done with a JTAG compatiable device. As the tool nrjprog is used a SEGGER J-link is required.
 
-IMAGE TAG IN PROGRAMMING ORIENTATION
+![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/programmer.png)
 
 To program the board attach the J-Link to your computer and then pressed the debug probe against the target board as show above, then run the
 following commands from the arribada_nrf52840_tracker root directory:

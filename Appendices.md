@@ -20,14 +20,15 @@ The above command will execute the steps in the following order:
 
 The table below indicates typical performance over a range of RSSI operating values for downloading a log file:
 
-RSSI Bytes Time Speed (bits per second)
--35 957433 60.6 126393.795379538
--50 957217 61.861 123789.398813469
--65 957245 63.352 120879.530243718
--72 957329 65.106 117633.274966977
--78 957357 65.464 116993.400953196
--82 957385 109.791 69760.5450355676
--90 Fail
+| RSSI | Bytes | Time | Speed (bits per second) |
+|------|-------|------|-------------------------|
+|-35 | 957433 | 60.6 | 126393.795379538 |
+|-50 | 957217 | 61.861 | 123789.398813469 |
+|-65 | 957245 | 63.352 | 120879.530243718 |
+|-72 | 957329 | 65.106 | 117633.274966977 |
+|-78 | 957357 | 65.464 | 116993.400953196 |
+|-82 | 957385 | 109.791 | 69760.5450355676|
+|-90 | Fail|||
 
 A typical value of RSSI is -30 dBm with < 1 cm separation between antennas. The operational link range is 10 - 15 meters based on using 1M PHY mode and 0 dBm transmit power.
 

@@ -367,11 +367,11 @@ To collect the latest satellite orbital information visit the Argos website at: 
 
 After signing in you MUST ensure that your time is set to UTC. This can be confirmed by checking the top right of the webpage as seen below.
 
-IMAGE OF DAVIES UTC
+![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/argos2.png)
 
 Once this is set, navigate to the "Satellite pass prediction" page, ensure "NK" and "NN" are NOT ticked under "Satellite choice". This is because these two satellites do not support the Argos 3 messages that we are using.
 
-IMAGES OF ARGOS
+![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/argos1.png)
 
 Now click "Download satellite AOP" and save the file to disk.
 

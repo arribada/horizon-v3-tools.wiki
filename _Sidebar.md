@@ -1,4 +1,4 @@
-# V3 Quickstart guide
+# Quickstart guide
 [Introduction](Home)	
 
 [Prerequisites](Prerequisites)

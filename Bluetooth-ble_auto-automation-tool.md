@@ -17,6 +17,7 @@ ble_auto [ --debug ] [ --connection_retry <number_of_connection_attempts> ] [ --
 ```
 
 Each command-line option effectively represents a different task to be carried out during the servicing of discovered tracker devices. Multiple tasks can be run sequentially when servicing each device. The following command-line example will:
+
 * Output all information logging messages to the log file called log_file
 * Obtain status information, such as battery level, log file size, last known GPS position (always done by default and can not be disabled)
 * Download the log file of each device discovered (if one exists) and convert it to JSON (always done by default)
@@ -27,7 +28,7 @@ Each command-line option effectively represents a different task to be carried o
 $ sudo ble_auto --config config_new.json --gps_almanac mgaoffline.ubx --datetime 2>&1 | tee log_file
 ```
 
-For each device found, its log file shall be downloaded unless the --log_skip_download option is specified. The log file(s) create shall be of the form ble_auto_ddmmyyyy_hhmmss_xxxxxxxxxxxx.bin and ble_auto_ddmmyyyy_hhmmss_xxxxxxxxxxxx.json where ddmmyyyy is the current date, hhmmss is the current time and xxxxxxxxxxxx is the bluetooth device address in hexadecimal digits.
+For each device found, its log file shall be downloaded unless the `--log_skip_download` option is specified. The log file(s) create shall be of the form `ble_auto_ddmmyyyy_hhmmss_xxxxxxxxxxxx.bin` and `ble_auto_ddmmyyyy_hhmmss_xxxxxxxxxxxx.json` where `ddmmyyyy` is the current date, `hhmmss` is the current time and `xxxxxxxxxxxx` is the bluetooth device address in hexadecimal digits.
 
 ## Example output
 

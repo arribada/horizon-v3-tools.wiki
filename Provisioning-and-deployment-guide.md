@@ -56,7 +56,7 @@ For each user account you wish to create, execute the steps below:
 Execute the following commands from the command line:
 
 ```
-aws configure
+sudo aws configure
 AWS Access Key ID []: <enter your AWS Access Key ID here>
 AWS Secret Access Key []: <enter your AWS Secret Access Key here>
 Default region name []: <enter region name eg us-west-2>

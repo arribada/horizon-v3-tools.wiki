@@ -255,9 +255,17 @@ $ sudo cellular_config --root_ca VeriSign-Class-3-Public-Primary-Certification-A
 
 ### JSON configuration file preparation
 
+First, the endpoint address must be requested from AWS:
+
+```
+$ aws_config --get_iot_endpoint
+2019-03-28 19:43:22,359 credentials INFO Found credentials in shared credentials file:
+~/.aws/credentials a8fb7n41z7p2n.iot.us-west-2.amazonaws.com
+```
+
 A yourThingName.json file should be created for each tracker board that has been registered into AWS. Each file should be largely identical with the exception of device-specific parameters that should be set as follows. 
 
-For the IOT configuration, the following fields are needed for the device-specific IOT cellular AWS configuration:
+For the IOT configuration, the following fields are needed for the device-specific IOT cellular AWS configuration (replace `xxxxxxxxx` with the endpoint address obtained from `--get_iot_endpoint`:
 
 ```
 {
@@ -271,14 +279,6 @@ For the IOT configuration, the following fields are needed for the device-specif
         }
     }
 }
-```
-
-Note that the value for the "arn" field can be obtain by running the following command:
-
-```
-$ aws_config --get_iot_endpoint
-2019-03-28 19:43:22,359 credentials INFO Found credentials in shared credentials file:
-~/.aws/credentials a8fb7n41z7p2n.iot.us-west-2.amazonaws.com
 ```
 
 ***

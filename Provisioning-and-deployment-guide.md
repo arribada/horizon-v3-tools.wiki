@@ -187,6 +187,8 @@ These files should not be deleted. If you accidentally delete these files, you w
 
 ### Provisioning of device certificate and device key into AWS
 
+Now you need to notify AWS that you have a device, generate it a certificate and apply that certificate to the tag so it's able to verify its identity.
+
 The following steps may only be carried out by a user that is a member of the Admin group and should be carried out for each tracker board:
 
 ```

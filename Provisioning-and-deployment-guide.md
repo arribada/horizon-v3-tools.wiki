@@ -329,7 +329,7 @@ sudo tracker_config --erase_config
 Now confirm the currently active configuration stored in RAM is "empty":
 
 ```
-$ sudo tracker_config --read current_config.json
+$ sudo tracker_config --read_config current_config.json
 $ cat current_config.json
 {
     "version": 0, # TBD: will this be the default version when the system is not programmed?

@@ -283,6 +283,19 @@ Add the following parameters to the configuration file of your tag:
 }
 ```
 
+Next, add the cellular network login information. This information depends on your mobile network and can be obtained by visiting the website for your network and finding the APN settings. Add them to the configuration file as follows:
+
+```
+"cellular": {
+    "apn": {
+        "name": "Vodafone", 
+         "password": "", 
+         "username":
+    },
+    ...
+} 
+```
+
 Then apply it to your tag:
 
 ```

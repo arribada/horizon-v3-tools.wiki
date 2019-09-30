@@ -332,12 +332,6 @@ Now confirm the currently active configuration stored in RAM is "empty":
 $ sudo tracker_config --read_config current_config.json
 $ cat current_config.json
 {
-    "version": 0, # TBD: will this be the default version when the system is not programmed?
-    "logging": {
-        "fileSize": 0,
-        "fileType": "LINEAR",
-        "startEndSyncEnable": false
-    },
     "rtc": {
         "dateTime": "Mon Jan 1 00:23:40 2018"
     }

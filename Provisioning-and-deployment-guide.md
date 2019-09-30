@@ -316,12 +316,14 @@ sudo tracker_config --reset FLASH
 sudo tracker_config --reset CPU
 ```
 
+The tag's LED will now be red, signifying it doesn't have a log or configuration.
+
 ### Erase existing configuration
 
 This command will erase all existing configuration settings held in RAM before proceeding with provisioning:
 
 ```
-sudo tracker_config --erase
+sudo tracker_config --erase_config
 ```
 
 Now confirm the currently active configuration stored in RAM is "empty":

@@ -242,9 +242,15 @@ The file yourThingName.cert is an automatically generated file. It is the device
 The following steps should be carried out for each tracker board, attach the tag, verify it is connected with `lsusb` and run:
 
 ```
-$ sudo cellular_config --root_ca
-VeriSign-Class-3-Public-Primary-Certification-Authority-G5.pem --cert yourThingName.cert --key yourThingName.key
-<Add example output here>
+$ sudo cellular_config --root_ca VeriSign-Class-3-Public-Primary-Certification-Authority-G5.pem --cert yourThingName.cert --key yourThingName.key
+2019-09-30 16:04:11,909    cellular    INFO    root-CA.pem removed successfully
+2019-09-30 16:04:12,037    cellular    INFO    deviceCert.pem removed successfully
+2019-09-30 16:04:12,166    cellular    INFO    deviceCert.key removed successfully
+2019-09-30 16:04:12,599    cellular    INFO    root-CA.pem added successfully
+2019-09-30 16:04:12,981    cellular    INFO    deviceCert.pem added successfully
+2019-09-30 16:04:13,443    cellular    INFO    deviceCert.key added successfully
+2019-09-30 16:04:13,457    cellular    INFO    COPS=2 set successfully
+2019-09-30 16:04:13,470    cellular    INFO    Settings saved successfully
 ```
 
 ### JSON configuration file preparation

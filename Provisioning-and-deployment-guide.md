@@ -177,7 +177,7 @@ VeriSign-Class-3-Public-Primary-Certification-Authority-G5.pem
 
 ***
 
-The file `arribada.cert` is an automatically generated file. It is the root CA certificate that has now been installed for your AWS account and is used as the root CA for generating all subsequent device certificates and keys by `aws_config`. This CA certificate is used by the AWS server to authenticate that any uploaded device certificates stem from a trusted root.
+The file `arribada.cert` is an automatically generated file. It is the root CA (Certificate Authority) certificate that has now been installed for your AWS account and is used as the root CA for generating all subsequent device certificates and keys by `aws_config`. This CA certificate is used by the AWS server to authenticate that any uploaded device certificates stem from a trusted root.
 
 The file `VeriSign-Class-3-Public-Primary-Certification-Authority-G5.pem` is supplied as part of the `arribada-tools-x.y.z` package. It is the primary CA used by all Amazon AWS services and can be used to authenticate the AWS servers.
 

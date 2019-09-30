@@ -9,6 +9,8 @@
 
 [Provisioning and deployment guide](Provisioning-and-deployment-guide)
 
+[Satellite configuration](Satellite-configuration)
+
 [Test modes](Test-modes)
 
 [Post-provisioning guide](Post-provisioning-guide)

@@ -281,6 +281,10 @@ For the IOT configuration, the following fields are needed for the device-specif
 }
 ```
 
+```
+sudo tracker_config --write configuration.json --set_date_time_utc
+```
+
 ***
 
 The ARN is specific to each AWS account and does not change unless you switch to different AWS account's login credentials.

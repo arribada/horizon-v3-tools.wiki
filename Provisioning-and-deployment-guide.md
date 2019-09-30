@@ -78,6 +78,12 @@ The above steps rely upon the AWS CLI tool being installed. Please make sure all
 
 The following steps may only be carried out by a user that is a member of the Admin group and need only be carried out once:
 
+***
+
+`UNIQUENAME` will be the name of your namespace. This namespace refers to group name of all your connected devices.
+
+***
+
 ```
 $ cd arribada_tools-x.y.z
 $ cd certificates

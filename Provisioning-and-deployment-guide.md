@@ -407,7 +407,7 @@ This will additionally set the RTC date and time to the local time of your PC.
 ### Create an empty log file
 
 ```
-sudo tracker_config --erase_log --create_log LINEAR
+sudo tracker_config --create_log LINEAR
 ```
 
 Upon completion of the above steps the status LED shall turn GREEN to indicate that provisioning has been successful.

@@ -82,6 +82,15 @@ The following steps may only be carried out by a user that is a member of the Ad
 
 `UNIQUENAME` will be the name of your namespace. This namespace refers to group name of all your connected devices.
 
+According to AWS, your namespace must follow these requirements:
+
+* Namespaces must be unique across all existing names used in Amazon S3.
+* Namespaces must comply with DNS naming conventions.
+* Namespaces must be at least 3 and no more than 63 characters long.
+* Namespaces must not contain uppercase characters or underscores.
+* Namespaces must start with a lowercase letter or number.
+* Namespaces must be a series of one or more labels. Adjacent labels are separated by a single period (.). Namespaces can contain lowercase letters, numbers, and hyphens. Each label must start and end with a lowercase letter or a number.
+
 ***
 
 ```

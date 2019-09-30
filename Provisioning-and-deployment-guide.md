@@ -265,7 +265,7 @@ $ aws_config --get_iot_endpoint
 
 A yourThingName.json file should be created for each tracker board that has been registered into AWS. Each file should be largely identical with the exception of device-specific parameters that should be set as follows. 
 
-For the IOT configuration, the following fields are needed for the device-specific IOT cellular AWS configuration (replace `xxxxxxxxx` with the endpoint address obtained from `--get_iot_endpoint`:
+For the IOT configuration, the following fields are needed for the device-specific IOT cellular AWS configuration (replace `xxxxxxxxx` with the endpoint address obtained from `--get_iot_endpoint`):
 
 ```
 {

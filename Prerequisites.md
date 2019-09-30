@@ -20,6 +20,7 @@ Run the following commands to install necessary software and check the version n
 sudo apt-get update
 sudo apt-get install -y git python python-pip libglib2.0-dev libyaml-dev libpython2.7-dev usbutils
 sudo pip install setuptools
+sudo pip install 'six==1.11.0' --force-reinstall
 unzip arribada_tools-x.y.z.zip
 cd arribada_tools-x.y.z
 sudo python setup.py install

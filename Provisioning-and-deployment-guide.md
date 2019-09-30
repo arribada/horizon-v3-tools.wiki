@@ -255,7 +255,7 @@ $ sudo cellular_config --root_ca VeriSign-Class-3-Public-Primary-Certification-A
 
 ### JSON configuration file preparation
 
-First, the endpoint address must be requested from AWS:
+First, the endpoint address must be requested from AWS. This address is the URL which the tag will use to send data to AWS:
 
 ```
 $ aws_config --get_iot_endpoint

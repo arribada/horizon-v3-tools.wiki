@@ -59,7 +59,7 @@ Execute the following commands from the command line, getting the information re
 sudo aws configure
 AWS Access Key ID []: <enter your AWS Access Key ID here>
 AWS Secret Access Key []: <enter your AWS Secret Access Key here>
-Default region name []: <enter region name eg us-west-2>
+Default region name []: us-west-2
 Default output format [None]: <leave blank>
 ```
 

@@ -357,6 +357,16 @@ Upon registration to the service, a token shall be issued that permits access to
 
 http://offline-live1.services.u-blox.com/GetOfflineData.ashx?token=insert_your_token_here&gnss=gps,glo&period=4
 
+***
+
+**Example link with token, remove before sharing wiki:**
+
+[http://offline-live1.services.u-blox.com/GetOfflineData.ashx?token=_Wa-6VGnm06BSdw7XA_9LA;gnss=gps;period=4](http://offline-live1.services.u-blox.com/GetOfflineData.ashx?token=_Wa-6VGnm06BSdw7XA_9LA;gnss=gps;period=4)
+
+
+***
+
+
 This assumes an almanac for a 4 week period with data for both the GNSS and GLONASS satellite systems. Note that it is necessary to add your own token to the URL otherwise this will result in a Bad Request error from the AssistNow offline server.
 
 To apply the almanac file to the tracker board, enter the following command:

@@ -53,7 +53,7 @@ For each user account you wish to create, execute the steps below:
 
 ## Configure user security credentials
 
-Execute the following commands from the command line:
+Execute the following commands from the command line, getting the information requested from `credentials.csv`:
 
 ```
 sudo aws configure

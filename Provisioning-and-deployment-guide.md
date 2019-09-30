@@ -425,7 +425,7 @@ The system configuration file is described using JSON. Refer to the section JSON
 To apply the JSON configuration file to the tracker board, enter the following commands:
 
 ```
-sudo tracker_config --write yourThingName.json --setdatetime "`date`"
+sudo tracker_config --write_config yourThingName.json --set_date_time_utc
 ```
 
 This will additionally set the RTC date and time to the local time of your PC.

@@ -147,6 +147,14 @@ Successfully created/updated stack - PushLoggingIOT
 
 ***
 
+If this command fails and `The AWS Access Key Id needs a subscription for the service ...` occurs, this can be fixed by verifying you have a payment method set up in your AWS account and it has been at least 24 hours since this method was added to the account (Amazon can take a day to verify the card).
+
+If the error persists, the subscription can be confirmed by clicking [here](https://portal.aws.amazon.com/billing/signup?type=resubscribe#/resubscribed).
+
+***
+
+***
+
 Before executing the above steps please ensure that the AWS sam tool is installed and on your PATH as described in the Plastic Tracker Quick Start Guide#Prerequisites section
 
 ***

@@ -265,7 +265,9 @@ $ aws_config --get_iot_endpoint
 
 A yourThingName.json file should be created for each tracker board that has been registered into AWS. Each file should be largely identical with the exception of device-specific parameters that should be set as follows. 
 
-For the IOT configuration, the following fields are needed for the device-specific IOT cellular AWS configuration (replace `xxxxxxxxx` with the endpoint address obtained from `--get_iot_endpoint`). Add the following parameters to the configuration file of your tag and apply it:
+For the IOT configuration, the following fields are needed for the device-specific IOT cellular AWS configuration (replace `xxxxxxxxx` with the endpoint address obtained from `--get_iot_endpoint`). 
+
+Add the following parameters to the configuration file of your tag:
 
 ```
 {
@@ -280,6 +282,8 @@ For the IOT configuration, the following fields are needed for the device-specif
     }
 }
 ```
+
+Then apply it to your tag:
 
 ```
 sudo tracker_config --write configuration.json --set_date_time_utc

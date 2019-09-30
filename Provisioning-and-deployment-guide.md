@@ -239,7 +239,7 @@ The file yourThingName.cert is an automatically generated file. It is the device
 
 ### Provisioning of per device certificate and keys into tracker
 
-The following steps should be carried out for each tracker board:
+The following steps should be carried out for each tracker board, attach the tag, verify it is connected with `lsusb` and run:
 
 ```
 $ sudo cellular_config --root_ca

@@ -69,7 +69,7 @@ command-line tools to authenticate remote user access.
 
 ***
 
-The above steps rely upon the AWS CLI tool being installed. Please make sure all dependency software is installed as outlined in the Plastic Tracker Quick Start Guide#Prerequisites section.
+The above steps rely upon the AWS CLI tool being installed. Please make sure all dependency software is installed as outlined in the Prerequisites section.
 
 ***
 

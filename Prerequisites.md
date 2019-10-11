@@ -20,13 +20,17 @@ For the first command the time on the computer must match local time otherwise u
 
 For second command scroll right to copy whole path.  
 
+For third and fourth command, requirement may already be satisfied if the install of Ubuntu already has that package.
+
 ```
 sudo apt-get update
 sudo apt-get install -y git python python-pip libglib2.0-dev libyaml-dev libpython2.7-dev usbutils
 sudo -H pip install setuptools
-sudo pip install 'six==1.11.0' --force-reinstall
+sudo -H pip install 'six==1.11.0' --force-reinstall
 pip install chevron==0.12
-unzip arribada_tools-x.y.z.zip
-cd arribada_tools-x.y.z
+mkdir tools
+cd tools
+unzip arribada_python_tools_x.y.z.zip
+cd arribada_python_tools_x.y.z
 sudo python setup.py install
 ```

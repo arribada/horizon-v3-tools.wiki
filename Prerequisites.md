@@ -14,9 +14,13 @@ The following release packages should be downloaded and installed:
 * nRF52840 bootloader file v5 Plastic_Tracker_Bootloader_v1.bin with md5sum: xxxxx
 * nRF52840 firmware image DFU file v1 Plastic_Tracker_DFU_v1.zip with md5sum: xxxxx
 
-Run the following commands to install necessary software and check the version numbers are correct.  
+Run the following commands to install necessary software and check the version numbers are correct. 
+ 
 For the first command the time on the computer must match local time otherwise updates for the repository will not be applied.  
-For second command scroll right to view whole command:
+
+For second command scroll right to copy whole path.  
+
+
 
 ```
 sudo apt-get update

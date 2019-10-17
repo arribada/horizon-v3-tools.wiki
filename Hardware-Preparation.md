@@ -41,7 +41,7 @@ make -C ports/nrf52840/bootloader flash
 
 To confirm the board is correctly programmed power it and check that the LED indicator is cycling between red, green and blue.
 
-Firmware can be updated using commands in the Provisioning Guide
+Firmware can be updated using commands in the Provisioning and deployment guide.
 
 ### Application programming via secure bootloader
 

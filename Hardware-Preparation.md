@@ -49,3 +49,20 @@ Firmware can be updated using commands in the Provisioning and deployment guide.
 pip install nrfutil
 sudo nrfutil dfu usb-serial -pkg PACKAGE.zip -p /dev/ttyACM0
 ```
+### Firmware programming on a previously programmed board
+
+## Using DFU util
+
+* With the board its normal orientation:
+
+![](https://github.com/arribada/horizon/blob/master/Wiki_images/back_tag.png)
+
+* Hold down the Boot button and press the Reset button to put the Nordic processor into DFU mode
+* From a Linux command prompt, run the following commands:
+
+```
+$ lsusb
+
+< Confirm you can see the following USB device >
+
+Bus 003 Device 010: ID 0483:df11 STMicroelectronics STM Device in DFU Mode

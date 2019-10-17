@@ -58,7 +58,7 @@ sudo nrfutil dfu usb-serial -pkg PACKAGE.zip -p /dev/ttyACM0
 ![](https://raw.githubusercontent.com/arribada/horizon-v3-tools/master/wiki_images/tag.png)
 
 * Hold down the Boot button and press the Reset button to put the Nordic processor into DFU mode
-* From a Linux command prompt, run the following commands:
+* From a Linux command prompt, run the following command:
 
 ```
 $ sudo nrfutil dfu usb-serial -pkg horizon_app_v8_debug_package_8f1ac5c.zip -p /dev/ttyACM0

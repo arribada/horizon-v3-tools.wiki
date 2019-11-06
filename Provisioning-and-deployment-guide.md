@@ -192,7 +192,7 @@ Now you need to notify AWS that you have a device, generate it a certificate and
 The following steps may only be carried out by a user that is a member of the Admin group and should be carried out for each tracker board:
 
 ```
-$ aws_config --register_thing yourThingName
+$ sudo aws_config --register_thing yourThingName
 2019-03-28 15:26:31,265 aws_config INFO Creating certificate and keys for yourThingName
 2019-03-28 15:26:31,312 aws_config INFO Registering yourThingName into AWS
 2019-03-28 15:26:31,591 credentials INFO Found credentials in shared credentials file: ~/.aws/credentials
